@@ -1,4 +1,4 @@
-# 🧠 NeuroSense AI
+# 🧠  AI Alzheimer model
 ## Multimodal Explainable Alzheimer's Screening System
 > An IEEE research project for early Alzheimer's detection using speech and handwriting analysis.
 
@@ -27,45 +27,7 @@ Place these files inside the `models/` folder:
 ### 3. Run the App
 ```bash
 streamlit run app.py
-```
 
----
-
-## 📁 Project Structure
-```
-NeuroSense_AI/
-├── app.py                        # Main Streamlit entry point
-├── requirements.txt
-├── README.md
-├── .gitignore
-├── .streamlit/
-│   └── config.toml               # Theme & server config
-├── models/                       # Place .pkl files here
-├── backend/
-│   ├── speech/
-│   │   ├── feature_extractor.py  # MFCC, Chroma, Mel extraction
-│   │   └── predictor.py          # Speech model inference
-│   ├── handwriting/
-│   │   └── predictor.py          # Handwriting model inference
-│   └── fusion/
-│       └── fusion.py             # Weighted fusion logic
-├── frontend/
-│   ├── styles/theme.py           # CSS & colors
-│   ├── components/cards.py       # Reusable UI components
-│   ├── charts/plots.py           # Plotly chart helpers
-│   └── pages/                    # One file per sidebar page
-│       ├── dashboard.py
-│       ├── patient_screening.py
-│       ├── speech_analysis.py
-│       ├── handwriting_analysis.py
-│       ├── fusion_page.py
-│       ├── explainable_ai.py
-│       ├── reports.py
-│       └── about.py
-├── assets/
-├── uploads/                      # Auto-created for audio uploads
-└── reports/                      # Auto-created for PDF reports
-```
 
 ---
 
